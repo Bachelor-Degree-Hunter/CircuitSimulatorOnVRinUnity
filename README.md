@@ -45,6 +45,6 @@
 ---
 ## สามารถดูรายละเอียดเพิ่มเติมได้ที่
 ```bash
-https://www.ce.kmitl.ac.th/Project/Detail?ProjectId=922
+[https://www.ce.kmitl.ac.th/Project/Detail?ProjectId=922](https://www.ce.kmitl.ac.th/Research/Detail?ResearchId=n922)
 ```
 
